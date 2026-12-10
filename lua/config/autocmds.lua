@@ -10,7 +10,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 
   -- Define the callback function to execute
   callback = function()
-    vim.highlight.on_yank({ timeout = 150 })
+    vim.hl.hl_op({ timeout = 150 })
   end,
 })
 
